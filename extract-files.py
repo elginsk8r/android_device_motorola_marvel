@@ -36,6 +36,10 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+    ('vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-goodixservice',
+        'vendor/bin/hw/android.hardware.biometrics.fingerprint-service-rbs', 'vendor/lib64/libgf_hal.so'): blob_fixup()
+        .replace_needed('android.hardware.biometrics.common-V3-ndk.so', 'android.hardware.biometrics.common-V4-ndk.so')
+        .replace_needed('android.hardware.biometrics.fingerprint-V3-ndk.so', 'android.hardware.biometrics.fingerprint-V4-ndk.so'),
     ('vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_gc13b0_eeprom.so',
         'vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_imx896_eeprom.so',
         'vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_imx917_eeprom.so',
