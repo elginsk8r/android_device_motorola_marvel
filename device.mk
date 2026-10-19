@@ -48,11 +48,12 @@ PRODUCT_COPY_FILES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.3-service.moto_sm7635_fod
+    android.hardware.biometrics.fingerprint-service.moto_sm7635_fod
 
 # Init
 PRODUCT_PACKAGES += \
-    init.mmi.overlay.rc
+    init.mmi.overlay.rc \
+    init.oem.fingerprint2.sh
 
 # Keylayout
 PRODUCT_COPY_FILES += \
