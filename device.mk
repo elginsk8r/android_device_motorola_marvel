@@ -85,6 +85,9 @@ PRODUCT_COPY_FILES += \
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
+# Vibrator
+TARGET_USES_TIKTAP_VIBRATOR := true
+
 # VINTF
 ODM_MANIFEST_SKUS += bn bnes dn dnes
 ODM_MANIFEST_BN_FILES := $(LOCAL_PATH)/vintf/manifest_bn.xml
