@@ -21,8 +21,8 @@ PRODUCT_SHIPPING_API_LEVEL := $(BOARD_SHIPPING_API_LEVEL)
 # Characteristics
 PRODUCT_CHARACTERISTICS := nosdcard
 
-# Inherit from motorola sm8550-common
-$(call inherit-product, device/motorola/sm8550-common/common.mk)
+# Inherit from motorola sm7635-common
+$(call inherit-product, device/motorola/sm7635-common/common.mk)
 
 # Overlay
 PRODUCT_PACKAGES += \
@@ -51,7 +51,7 @@ $(call add-product-dex-preopt-module-config,MotoSignatureApp,disable)
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.3-service.moto_sm8550_fod
+    android.hardware.biometrics.fingerprint@2.3-service.moto_sm7635_fod
 
 # Init
 PRODUCT_PACKAGES += \
@@ -106,10 +106,10 @@ ODM_MANIFEST_DNP_FILES := \
     $(LOCAL_PATH)/vintf/manifest_dnp.xml
 ODM_MANIFEST_N_FILES := \
     $(LOCAL_PATH)/vintf/manifest_n.xml \
-    device/motorola/sm8550-common/vintf/manifest_ss.xml
+    device/motorola/sm7635-common/vintf/manifest_ss.xml
 ODM_MANIFEST_NP_FILES := \
     $(LOCAL_PATH)/vintf/manifest_np.xml \
-    device/motorola/sm8550-common/vintf/manifest_ss.xml
+    device/motorola/sm7635-common/vintf/manifest_ss.xml
 
 # Inherit from vendor blobs
-$(call inherit-product, vendor/motorola/rtwo/rtwo-vendor.mk)
+$(call inherit-product, vendor/motorola/marvel/marvel-vendor.mk)

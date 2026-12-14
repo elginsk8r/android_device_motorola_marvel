@@ -3,13 +3,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/motorola/rtwo
+DEVICE_PATH := device/motorola/marvel
 
-# Inherit from motorola sm8550-common
-include device/motorola/sm8550-common/BoardConfigCommon.mk
+# Inherit from motorola sm7635-common
+include device/motorola/sm7635-common/BoardConfigCommon.mk
 
 # Bootloader
-TARGET_BOOTLOADER_BOARD_NAME := rtwo
+TARGET_BOOTLOADER_BOARD_NAME := marvel
 
 # Display
 TARGET_SCREEN_DENSITY := 400
@@ -43,4 +43,4 @@ BOARD_AVB_ROLLBACK_INDEX := 37
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := $(BOARD_AVB_ROLLBACK_INDEX)
 
 # inherit from the proprietary version
-include vendor/motorola/rtwo/BoardConfigVendor.mk
+include vendor/motorola/marvel/BoardConfigVendor.mk

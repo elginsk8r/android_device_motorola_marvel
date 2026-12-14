@@ -29,9 +29,9 @@ from extract_utils.tools import (
 )
 
 namespace_imports = [
-    'device/motorola/sm8550-common',
-    'vendor/motorola/sm8550-common',
-    'hardware/qcom-caf/sm8550',
+    'device/motorola/sm7635-common',
+    'vendor/motorola/sm7635-common',
+    'hardware/qcom-caf/sm8650',
     'hardware/qcom-caf/wlan',
     'hardware/motorola',
     'vendor/qcom/opensource/commonsys-intf/display',
@@ -63,7 +63,7 @@ extract_fns: extract_fns_user_type = {
 }
 
 module = ExtractUtilsModule(
-    'rtwo',
+    'marvel',
     'motorola',
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
@@ -75,7 +75,7 @@ module = ExtractUtilsModule(
 
 if __name__ == '__main__':
     utils = ExtractUtils.device_with_common(
-        module, 'sm8550-common', module.vendor
+        module, 'sm7635-common', module.vendor
     )
     utils.run()
 
