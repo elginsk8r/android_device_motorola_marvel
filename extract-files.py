@@ -36,17 +36,67 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
-    'vendor/lib64/libgf_hal.so': blob_fixup()
-        .replace_needed('vendor.goodix.hardware.biometrics.fingerprint@2.1_vendor.so', 'vendor.goodix.hardware.biometrics.fingerprint@2.1.so'),
-    'vendor/lib64/libmot_chi_desktop_helper.so': blob_fixup()
-        .add_needed('libgui_buffer_shim_vendor.so'),
-    'vendor/lib64/nfc_nci.nqx.default.hw.so': blob_fixup()
-    .add_needed('libbase_shim.so'),
-    (
-        'vendor/bin/hw/vendor.qti.camera.provider-service_64',
-        'vendor/lib64/camx.provider-impl.so',
-    ): blob_fixup()
-        .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so')
+    ('vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_gc13b0_eeprom.so',
+        'vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_imx896_eeprom.so',
+        'vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_imx917_eeprom.so',
+        'vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_s5kjns_eeprom.so',
+        'vendor/lib64/camera/com.mot.eeprom.mot_gt24p128g_s5kjns_uw_eeprom.so',
+        'vendor/lib64/camera/com.mot.eeprom.mot_gt24p64e_gc13a2_eeprom.so',
+        'vendor/lib64/camera/com.mot.eeprom.mot_gt24p64e_gc32e1_eeprom.so',
+        'vendor/lib64/camera/com.qti.ois.mot_dw9784_tele.so', 'vendor/lib64/camera/com.qti.sensor.mot_gc13a2.so',
+        'vendor/lib64/camera/com.qti.sensor.mot_gc13b0.so', 'vendor/lib64/camera/com.qti.sensor.mot_gc32e1.so',
+        'vendor/lib64/camera/com.qti.sensor.mot_imx896.so', 'vendor/lib64/camera/com.qti.sensor.mot_imx917.so',
+        'vendor/lib64/camera/com.qti.sensor.mot_s5kjns.so', 'vendor/lib64/camera/com.qti.sensor.mot_s5kjns_uw.so',
+        'vendor/lib64/camera/components/com.qti.node.depth.so',
+        'vendor/lib64/camera/components/com.qti.node.depthprovider.so',
+        'vendor/lib64/camera/components/com.qti.node.dewarp.so', 'vendor/lib64/camera/components/com.qti.node.eisv2.so',
+        'vendor/lib64/camera/components/com.qti.node.eisv3.so',
+        'vendor/lib64/camera/components/com.qti.node.evadepth.so', 'vendor/lib64/camera/components/com.qti.node.gme.so',
+        'vendor/lib64/camera/components/com.qti.node.gyrornn.so',
+        'vendor/lib64/camera/components/com.qti.node.hdr10pgen.so',
+        'vendor/lib64/camera/components/com.qti.node.hdr10phist.so',
+        'vendor/lib64/camera/components/com.qti.node.itofpreprocess.so',
+        'vendor/lib64/camera/components/com.qti.node.ml.so',
+        'vendor/lib64/camera/components/com.qti.node.mlinference.so',
+        'vendor/lib64/camera/components/com.qti.node.seg.so', 'vendor/lib64/camera/components/com.qti.node.swec.so',
+        'vendor/lib64/camera/components/com.qti.node.swregistration.so',
+        'vendor/lib64/camera/components/com.qti.stats.cnndriver.so',
+        'vendor/lib64/camera/components/com.vidhance.node.gme.so',
+        'vendor/lib64/camera/components/com.vidhance.node.preview.so',
+        'vendor/lib64/camera/components/com.vidhance.node.video.so',
+        'vendor/lib64/camera/components/libdepthmapwrapper_itof.so',
+        'vendor/lib64/camera/components/libdepthmapwrapper_secure.so', 'vendor/lib64/com.qti.camx.chiiqutils.so',
+        'vendor/lib64/com.qti.chiusecaseselector.so', 'vendor/lib64/com.qti.feature2.afbrckt.so',
+        'vendor/lib64/com.qti.feature2.anchorsync.so', 'vendor/lib64/com.qti.feature2.demux.so',
+        'vendor/lib64/com.qti.feature2.derivedoffline.so', 'vendor/lib64/com.qti.feature2.fusion.so',
+        'vendor/lib64/com.qti.feature2.generic.so', 'vendor/lib64/com.qti.feature2.gs.milos.so',
+        'vendor/lib64/com.qti.feature2.hdr.so', 'vendor/lib64/com.qti.feature2.mcreprocrt.so',
+        'vendor/lib64/com.qti.feature2.memcpy.so', 'vendor/lib64/com.qti.feature2.metadataserializer.so',
+        'vendor/lib64/com.qti.feature2.mfsr.milos.so', 'vendor/lib64/com.qti.feature2.mfsr.so',
+        'vendor/lib64/com.qti.feature2.ml.so', 'vendor/lib64/com.qti.feature2.mux.so',
+        'vendor/lib64/com.qti.feature2.qcfa.so', 'vendor/lib64/com.qti.feature2.rawhdr.so',
+        'vendor/lib64/com.qti.feature2.realtimeserializer.so', 'vendor/lib64/com.qti.feature2.rt.so',
+        'vendor/lib64/com.qti.feature2.rtmcx.so', 'vendor/lib64/com.qti.feature2.serializer.so',
+        'vendor/lib64/com.qti.feature2.statsregeneration.so', 'vendor/lib64/com.qti.feature2.stub.so',
+        'vendor/lib64/com.qti.feature2.swmf.so', 'vendor/lib64/com.qti.qseeutils.so',
+        'vendor/lib64/com.qualcomm.mcx.distortionmapper.so', 'vendor/lib64/com.qualcomm.mcx.linearmapper.so',
+        'vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so', 'vendor/lib64/com.qualcomm.mcx.policy.mfl.so',
+        'vendor/lib64/com.qualcomm.qti.mcx.usecase.extension.so', 'vendor/lib64/hw/camera.qcom.milos.so',
+        'vendor/lib64/hw/camera.qcom.so', 'vendor/lib64/hw/com.qti.chi.offline.so', 'vendor/lib64/libcamerapostproc.so',
+        'vendor/lib64/libcamxhwnodecontext.so', 'vendor/lib64/libcamxifestriping.so',
+        'vendor/lib64/libcamxncsdatafactory.so', 'vendor/lib64/libcommonchiutils.so', 'vendor/lib64/libhme.so',
+        'vendor/lib64/libipebpsstriping.so', 'vendor/lib64/libipebpsstriping170.so',
+        'vendor/lib64/libipebpsstriping480.so', 'vendor/lib64/libisphwsetting.so', 'vendor/lib64/libjpege.so',
+        'vendor/lib64/libmctfengine_stub.so', 'vendor/lib64/libmfec.so', 'vendor/lib64/libmmcamera_bestats.so',
+        'vendor/lib64/libmmcamera_cac.so', 'vendor/lib64/libmmcamera_lscv35.so', 'vendor/lib64/libmmcamera_mfnr.so',
+        'vendor/lib64/libmmcamera_mfnr_t4.so', 'vendor/lib64/libmmcamera_pdpc.so', 'vendor/lib64/libopestriping.so',
+        'vendor/lib64/libtfestriping.so', 'vendor/lib64/libubifocus.so',
+        'vendor/lib64/vendor.qti.hardware.camera.aon-service-impl.so',
+        'vendor/lib64/vendor.qti.hardware.camera.offlinecamera-service-impl.so'): blob_fixup()
+        .replace_needed('android.hardware.graphics.allocator-V1-ndk.so', 'android.hardware.graphics.allocator-V2-ndk.so'),
+    ('vendor/lib64/hw/com.qti.chi.override.so', 'vendor/lib64/libcamximageformatutils.so',
+        'vendor/lib64/libchifeature2.so', 'vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so'): blob_fixup()
+        .remove_needed('android.hardware.graphics.allocator-V1-ndk.so'),
 }  # fmt: skip
 
 extract_fns: extract_fns_user_type = {
