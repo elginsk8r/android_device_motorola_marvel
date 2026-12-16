@@ -66,7 +66,6 @@ $(call soong_config_set_bool,livedisplay_sysfs,enable_af,true)
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.nxp \
     com.android.nfc_extras \
-    nqnfcinfo \
     Tag
 
 # Permissions
