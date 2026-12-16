@@ -16,7 +16,7 @@ TARGET_SCREEN_DENSITY := 400
 
 # Kernel
 TARGET_KERNEL_CONFIG += \
-	vendor/ext_config/moto-kalama-rtwo.config
+	vendor/ext_config/moto-pineapple-marvel.config
 
 # Partitions
 ifneq ($(WITH_GMS),true)
