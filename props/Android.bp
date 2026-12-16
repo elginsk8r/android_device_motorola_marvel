@@ -4,13 +4,15 @@
 //
 
 prebuilt_etc {
-    name: "hardware.sku.XT2301-1.prop",
-    src: "hardware.sku.XT2301-1.prop",
+    name: "hardware.sku.XT2605-5.prop",
+    src: "hardware.sku.XT2605-5.prop",
+    sub_dir: "motorola/props",
     product_specific: true,
 }
 
 prebuilt_etc {
-    name: "hardware.sku.XT2301-5.prop",
-    src: "hardware.sku.XT2301-5.prop",
+    name: "hardware.sku.XT2605-7.prop",
+    src: "hardware.sku.XT2605-7.prop",
+    sub_dir: "motorola/props",
     product_specific: true,
 }

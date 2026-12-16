@@ -77,8 +77,8 @@ PRODUCT_COPY_FILES += \
 
 # Properties
 PRODUCT_PACKAGES += \
-    hardware.sku.XT2301-1.prop \
-    hardware.sku.XT2301-5.prop
+    hardware.sku.XT2605-5.prop \
+    hardware.sku.XT2605-7.prop
 
 # Thermal
 PRODUCT_COPY_FILES += \
