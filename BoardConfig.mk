@@ -12,7 +12,7 @@ include device/motorola/sm7635-common/BoardConfigCommon.mk
 TARGET_BOOTLOADER_BOARD_NAME := marvel
 
 # Display
-TARGET_SCREEN_DENSITY := 400
+TARGET_SCREEN_DENSITY := 450
 
 # Kernel
 TARGET_KERNEL_CONFIG += \
