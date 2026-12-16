@@ -85,19 +85,11 @@ PRODUCT_COPY_FILES += \
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
 # VINTF
-ODM_MANIFEST_SKUS += dn dne dnp n np
-ODM_MANIFEST_DN_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_dn.xml
-ODM_MANIFEST_DNE_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_dne.xml
-ODM_MANIFEST_DNP_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_dnp.xml
-ODM_MANIFEST_N_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_n.xml \
-    device/motorola/sm7635-common/vintf/manifest_ss.xml
-ODM_MANIFEST_NP_FILES := \
-    $(LOCAL_PATH)/vintf/manifest_np.xml \
-    device/motorola/sm7635-common/vintf/manifest_ss.xml
+ODM_MANIFEST_SKUS += bn bnes dn dnes
+ODM_MANIFEST_BN_FILES := $(LOCAL_PATH)/vintf/manifest_bn.xml
+ODM_MANIFEST_BNES_FILES := $(LOCAL_PATH)/vintf/manifest_bnes.xml
+ODM_MANIFEST_DN_FILES := $(LOCAL_PATH)/vintf/manifest_dn.xml
+ODM_MANIFEST_DNES_FILES := $(LOCAL_PATH)/vintf/manifest_dnes.xml
 
 # Inherit from vendor blobs
 $(call inherit-product, vendor/motorola/marvel/marvel-vendor.mk)
